@@ -1,4 +1,4 @@
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -20,6 +20,7 @@ section {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     column-gap: 25px;
+    row-gap: 50px;
 }
 
 article {
@@ -28,10 +29,6 @@ article {
     row-gap: 10px;
 }
 
-article div {
-
-
-}
 
 button {
     display: grid;
@@ -42,4 +39,4 @@ button {
     background-color: rgb(49, 138, 255);
     color: white;
     width: 50%;
-}
+} */
